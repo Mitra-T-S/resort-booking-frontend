@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MANSION Resorts — Since 2016</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;0,900;1,400;1,600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- ══════════════ NAV ══════════════ -->
+<nav id="mainNav">
+  <a href="#home" class="nav-logo">
+    <img class="nav-logo-img" src="assets/logo.png" alt="Mansion Resorts" onerror="this.classList.add('errored')"/>
+    <span class="nav-logo-text">MANSION Resorts</span>
+  </a>
+  <ul class="nav-center">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#rooms">Rooms</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="btn-avail" onclick="openModal()">Check Availability</button>
+  <!-- Mobile hamburger -->
+  <button class="nav-hamburger" id="navHamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Mobile drawer -->
+<ul class="nav-drawer" id="navDrawer">
+  <li><a href="#home" onclick="closeDrawer()">Home</a></li>
+  <li><a href="#about" onclick="closeDrawer()">About</a></li>
+  <li><a href="#rooms" onclick="closeDrawer()">Rooms</a></li>
+  <li><a href="#gallery" onclick="closeDrawer()">Gallery</a></li>
+  <li><a href="#contact" onclick="closeDrawer()">Contact</a></li>
+  <li style="padding-top:12px;border:none;">
+    <button class="btn-avail" style="width:100%;margin-top:4px;" onclick="closeDrawer();openModal()">Check Availability</button>
+  </li>
+</ul>
+
+<!-- ══════════════ HERO ══════════════ -->
+<section id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+
+  <div class="hero-counter">
+    <span>01</span><span>02</span>
+    <span class="active">03</span>
+    <div class="hero-counter-line"></div>
+    <span>04</span><span>05</span>
+  </div>
+
+  <div class="hero-content">
+    <h1 class="hero-title">MANSION</h1>
+    <p class="hero-title-sub">Resorts</p>
+    <div class="hero-divider"></div>
+  </div>
+
+  <div class="hero-scroll-hint">
+    <div class="scroll-line"></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<!-- ══════════════ ABOUT ══════════════ -->
+<section id="about">
+  <div class="about-wrap">
+    <div class="about-text reveal">
+      <p class="section-label">Our Story</p>
+      <h2 class="section-title">A <em>Legacy</em> of Timeless Elegance</h2>
+      <div class="gold-rule" style="margin:18px 0;"></div>
+      <p>Nestled amid sweeping manicured grounds and framed by a crisp open sky, Mansion Resorts was founded in 2016 with a singular vision — to create a sanctuary where discerning travellers could escape the ordinary and immerse themselves in the art of gracious living.</p>
+      <p>Our estate blends classic colonial grandeur with thoughtful modern amenities. Every corner has been curated with meticulous attention to detail, from the cedar-shingle façades to the ornate verandahs that invite guests to pause, breathe, and savour the moment.</p>
+      <p>At Mansion Resorts, hospitality is not a service — it is an heirloom passed down through every smile, every ritual, every memory made here.</p>
+      <div class="about-stats">
+        <div class="stat-box"><div class="stat-number">48</div><div class="stat-label">Luxury Rooms</div></div>
+        <div class="stat-box"><div class="stat-number">9+</div><div class="stat-label">Years</div></div>
+        <div class="stat-box"><div class="stat-number">98%</div><div class="stat-label">Satisfaction</div></div>
+      </div>
+    </div>
+    <div class="about-visual reveal">
+      <img class="about-img-main" src="assets/about.jpg" alt="Mansion Resorts Estate"/>
+      <div class="about-badge"><span class="about-badge-num">9+</span><span class="about-badge-txt">Years</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ AMENITIES ══════════════ -->
+<section id="amenities">
+  <div class="amenities-inner">
+    <div class="amenities-header reveal">
+      <p class="section-label">What We Offer</p>
+      <h2 class="section-title">Curated <em>Experiences</em></h2>
+      <div class="gold-rule"></div>
+    </div>
+    <div class="amenities-grid">
+      <div class="amenity-block reveal"><span class="amenity-icon">🏊</span><div class="amenity-name">Infinity Pool</div><div class="amenity-desc">Olympic-length pool overlooking the estate grounds, open sunrise to midnight.</div></div>
+      <div class="amenity-block reveal"><span class="amenity-icon">🧖</span><div class="amenity-name">Resort Spa</div><div class="amenity-desc">12 private treatment rooms with signature wellness rituals and massage therapies.</div></div>
+      <div class="amenity-block reveal"><span class="amenity-icon">🍽️</span><div class="amenity-name">Fine Dining</div><div class="amenity-desc">Two in-house restaurants with curated menus, garden seating, and private dining options.</div></div>
+      <div class="amenity-block reveal"><span class="amenity-icon">🎾</span><div class="amenity-name">Sports &amp; Play</div><div class="amenity-desc">Tennis courts, badminton, cycling trails, and a 9-hole putting green on the estate.</div></div>
+      <div class="amenity-block reveal"><span class="amenity-icon">🌿</span><div class="amenity-name">Estate Gardens</div><div class="amenity-desc">10 acres of manicured botanical gardens with guided heritage walks at dawn and dusk.</div></div>
+      <div class="amenity-block reveal"><span class="amenity-icon">🚐</span><div class="amenity-name">Transport</div><div class="amenity-desc">Complimentary airport pickup, estate shuttle, and local sightseeing taxi arrangements.</div></div>
+      <div class="amenity-block reveal"><span class="amenity-icon">🎭</span><div class="amenity-name">Events &amp; Gatherings</div><div class="amenity-desc">Banquet halls, open lawns, and event coordination for families, reunions, and celebrations.</div></div>
+      <div class="amenity-block reveal"><span class="amenity-icon">📶</span><div class="amenity-name">Business Centre</div><div class="amenity-desc">High-speed Wi-Fi, meeting rooms, and a work-friendly lounge for travelling professionals.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ ROOMS ══════════════ -->
+<section id="rooms">
+  <div class="rooms-header reveal">
+    <p class="section-label">Accommodations</p>
+    <h2 class="section-title">Choose Your <em>Stay</em></h2>
+    <div class="gold-rule"></div>
+    <p class="sub">From cosy rooms for solo travellers to spacious bungalows for the whole group — every stay is designed to feel like home, only better.</p>
+  </div>
+  <div class="rooms-grid">
+
+    <div class="room-card reveal">
+      <div class="room-img-wrap">
+        <img src="assets/room-classic.jpg" alt="Classic Room"/>
+        <span class="room-tag">Solo / Couple</span>
+      </div>
+      <div class="room-body">
+        <div class="room-name">Classic Room</div>
+        <div class="room-desc">A well-appointed room with a king bed, private balcony, and garden views — perfect for a solo traveller or a couple.</div>
+        <div class="room-meta">
+          <span class="room-meta-item"><svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>1–2 Guests</span>
+          <span class="room-meta-item">📐 320 sq ft</span>
+          <span class="room-meta-item">🛏 King Bed</span>
+        </div>
+        <div class="room-footer">
+          <div><div class="room-price-label">Per Night from</div><div class="room-price">₹4,200 <span>/ night</span></div></div>
+          <button class="btn-room" onclick="openModal()">Book Now</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="room-card reveal">
+      <div class="room-img-wrap">
+        <img src="assets/room-twin.jpg" alt="Twin Room"/>
+      </div>
+      <div class="room-body">
+        <div class="room-name">Twin Room</div>
+        <div class="room-desc">Two comfortable beds side by side — ideal for friends or colleagues. Shared veranda with forest and lawn views.</div>
+        <div class="room-meta">
+          <span class="room-meta-item"><svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>2 Guests</span>
+          <span class="room-meta-item">📐 360 sq ft</span>
+          <span class="room-meta-item">🛏 Twin Beds</span>
+        </div>
+        <div class="room-footer">
+          <div><div class="room-price-label">Per Night from</div><div class="room-price">₹5,000 <span>/ night</span></div></div>
+          <button class="btn-room" onclick="openModal()">Book Now</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="room-card reveal">
+      <div class="room-img-wrap">
+        <img src="assets/room-deluxe.jpg" alt="Deluxe Room"/>
+        <span class="room-tag">Best Value</span>
+      </div>
+      <div class="room-body">
+        <div class="room-name">Deluxe Room</div>
+        <div class="room-desc">Upgraded comfort with a larger living area, soaking tub, and a private sit-out facing the manicured lawns.</div>
+        <div class="room-meta">
+          <span class="room-meta-item"><svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>2–3 Guests</span>
+          <span class="room-meta-item">📐 480 sq ft</span>
+          <span class="room-meta-item">🛁 Soaking Tub</span>
+        </div>
+        <div class="room-footer">
+          <div><div class="room-price-label">Per Night from</div><div class="room-price">₹6,500 <span>/ night</span></div></div>
+          <button class="btn-room" onclick="openModal()">Book Now</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="room-card reveal">
+      <div class="room-img-wrap">
+        <img src="assets/room-family-small.jpg" alt="Family Suite Small"/>
+        <span class="room-tag" style="background:var(--slate);color:#fff;">Family · Small</span>
+      </div>
+      <div class="room-body">
+        <div class="room-name">Family Suite — Small</div>
+        <div class="room-desc">One king bed with a cosy bunk section — great for a family of 3–4 with a private balcony overlooking the lawns.</div>
+        <div class="room-meta">
+          <span class="room-meta-item"><svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>3–4 Guests</span>
+          <span class="room-meta-item">📐 580 sq ft</span>
+          <span class="room-meta-item">🛏 King + Bunks</span>
+        </div>
+        <div class="room-footer">
+          <div><div class="room-price-label">Per Night from</div><div class="room-price">₹7,800 <span>/ night</span></div></div>
+          <button class="btn-room" onclick="openModal()">Book Now</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="room-card reveal">
+      <div class="room-img-wrap">
+        <img src="assets/room-family-large.jpg" alt="Family Suite Large"/>
+        <span class="room-tag" style="background:var(--slate);color:#fff;">Family · Large</span>
+      </div>
+      <div class="room-body">
+        <div class="room-name">Family Suite — Large</div>
+        <div class="room-desc">Two separate bedrooms plus a shared lounge and kitchenette — ideal for larger families or groups of 5–6.</div>
+        <div class="room-meta">
+          <span class="room-meta-item"><svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>5–6 Guests</span>
+          <span class="room-meta-item">📐 820 sq ft</span>
+          <span class="room-meta-item">🛏 2 Bedrooms</span>
+        </div>
+        <div class="room-footer">
+          <div><div class="room-price-label">Per Night from</div><div class="room-price">₹9,500 <span>/ night</span></div></div>
+          <button class="btn-room" onclick="openModal()">Book Now</button>
+        </div>
+      </div>
+    </div>
+</section>
+
+<!-- ══════════════ GALLERY ══════════════ -->
+<section id="gallery">
+  <div class="gallery-header reveal">
+    <p class="section-label">Visual Story</p>
+    <h2 class="section-title">Life at <em>Mansion</em></h2>
+    <div class="gold-rule"></div>
+  </div>
+  <div class="gallery-grid">
+    <div class="g-item"><img src="assets/gallery-grounds.jpg" alt="Estate"/><div class="g-overlay"><span class="g-overlay-text">Estate Grounds</span></div></div>
+    <div class="g-item"><img src="assets/gallery-dining.jpg" alt="Dining"/><div class="g-overlay"><span class="g-overlay-text">Fine Dining</span></div></div>
+    <div class="g-item"><img src="assets/gallery-spa.jpg" alt="Spa"/><div class="g-overlay"><span class="g-overlay-text">Spa &amp; Wellness</span></div></div>
+    <div class="g-item"><img src="assets/gallery-pool.jpg" alt="Pool"/><div class="g-overlay"><span class="g-overlay-text">Infinity Pool</span></div></div>
+    <div class="g-item"><img src="assets/gallery-suite.jpg" alt="Suite"/><div class="g-overlay"><span class="g-overlay-text">Suite Interiors</span></div></div>
+    <div class="g-item"><img src="assets/gallery-architecture.jpg" alt="Architecture"/><div class="g-overlay"><span class="g-overlay-text">Heritage Architecture</span></div></div>
+  </div>
+</section>
+
+<!-- ══════════════ CONTACT ══════════════ -->
+<section id="contact">
+  <div class="contact-inner">
+    <div class="contact-info reveal">
+      <p class="section-label">Find Us</p>
+      <h2 class="contact-resort-name">MANSION<br/>Resorts</h2>
+      <p class="contact-since">Est. 2016 · Luxury Redefined</p>
+      <div class="contact-items">
+
+        <!-- Address → Google Maps -->
+        <div class="contact-item">
+          <div class="contact-icon">📍</div>
+          <div>
+            <div class="contact-detail-label">Address</div>
+            <a href="https://maps.google.com/?q=Munnar+Hill+Station+Resort,+Pothamedu+View+Point+Road,+Munnar,+Kerala+685612" target="_blank" rel="noopener">
+              <div class="contact-detail-value">Pothamedu View Point Road,<br/>Munnar, Kerala 685 612</div>
+              <div class="contact-link-hint">↗ Open in Google Maps</div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Phone → tel: -->
+        <div class="contact-item">
+          <div class="contact-icon">📞</div>
+          <div>
+            <div class="contact-detail-label">Reservations</div>
+            <a href="tel:+914865223456">
+              <div class="contact-detail-value">+91 48652 23456</div>
+              <div class="contact-link-hint">↗ Tap to call</div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Email → mailto: -->
+        <div class="contact-item">
+          <div class="contact-icon">📧</div>
+          <div>
+            <div class="contact-detail-label">Email</div>
+            <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=reservations%40mansionresorts.com&amp;su=Reservation%20Enquiry%20%E2%80%94%20Mansion%20Resorts&amp;body=Dear%20Mansion%20Resorts%20Team%2C%0A%0AI%20would%20like%20to%20enquire%20about%20a%20stay%20at%20your%20resort.%0A%0A" target="_blank" rel="noopener">
+              <div class="contact-detail-value">reservations@mansionresorts.com</div>
+              <div class="contact-link-hint">↗ Open Gmail &amp; compose</div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Hours (no link) -->
+        <div class="contact-item">
+          <div class="contact-icon">⏰</div>
+          <div>
+            <div class="contact-detail-label">Concierge Hours</div>
+            <div class="contact-detail-value">24 Hours · 7 Days a Week</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Enquiry Form -->
+    <div class="contact-form reveal">
+      <p class="form-title">Send an <em style="font-style:italic;color:var(--sky-gold);">Enquiry</em></p>
+      <div class="form-group">
+        <label class="form-label">Full Name <span style="color:var(--text-muted);font-size:9px;">(letters only)</span></label>
+        <input type="text" class="form-input" id="enquiryName"
+               placeholder="Your Name"
+               pattern="[A-Za-z\s]+"
+               inputmode="text"
+               autocomplete="name"
+               title="Please enter letters only — no numbers or special characters"/>
+        <span id="nameHint" style="display:none;font-size:11px;color:#c0392b;margin-top:-6px;font-family:Lora,serif;">Only alphabets and spaces are allowed.</span>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Email Address</label>
+        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=reservations%40mansionresorts.com&amp;su=Reservation%20Enquiry%20%E2%80%94%20Mansion%20Resorts&amp;body=Dear%20Mansion%20Resorts%20Team%2C%0A%0AI%20would%20like%20to%20enquire%20about%20a%20stay%20at%20your%20resort.%0A%0A"
+           target="_blank"
+           rel="noopener"
+           class="form-input"
+           style="display:flex;align-items:center;gap:10px;cursor:pointer;text-decoration:none;color:var(--text-primary);">
+          <span style="font-size:18px;">&#x2709;&#xFE0F;</span>
+          <span>reservations@mansionresorts.com</span>
+        </a>
+        <span style="font-size:10px;color:var(--sky-600);margin-top:-6px;font-family:Lora,serif;">&#x2197; Click to open Gmail &amp; compose</span>
+      </div>
+      <div class="form-row">
+        <div class="form-group"><label class="form-label">Check-in Date</label><input type="date" class="form-input" id="enquiryCheckin"/></div>
+        <div class="form-group"><label class="form-label">Check-out Date</label><input type="date" class="form-input" id="enquiryCheckout"/></div>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Message <span style="color:var(--text-muted);font-size:9px;">(min. 5 characters)</span></label>
+        <textarea class="form-textarea" id="enquiryMsg" placeholder="Tell us about your requirements…" minlength="5"></textarea>
+      </div>
+      <button class="btn-submit" onclick="submitEnquiry()">Send Enquiry</button>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ FOOTER ══════════════ -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <img class="footer-logo-img" src="assets/logo.png" alt="Mansion Resorts" onerror="this.style.display='none'"/>
+      <div class="footer-logo-text">MANSION Resorts</div>
+    </div>
+    <ul class="footer-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#rooms">Rooms</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="footer-copy">© 2026 Mansion Resorts. All rights reserved.</div>
+  </div>
+  <div class="footer-bottom">
+    <p style="font-size:10px;color:rgba(245,237,224,0.2);">Mansion Resorts · Est. 2016 · Where Heritage Meets Comfort</p>
+  </div>
+</footer>
+
+<!-- ══════════════ MODAL ══════════════ -->
+<div class="modal-overlay" id="availModal">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <p class="modal-title">Check <em style="font-style:italic;color:var(--sky-gold);">Availability</em></p>
+    <div class="form-row">
+      <div class="form-group"><label class="form-label">Check-in</label><input type="date" class="form-input" id="modalCheckin"/></div>
+      <div class="form-group"><label class="form-label">Check-out</label><input type="date" class="form-input" id="modalCheckout"/></div>
+    </div>
+    <div class="form-row">
+      <div class="form-group"><label class="form-label">Adults</label><input type="number" class="form-input" min="1" max="10" placeholder="2"/></div>
+      <div class="form-group"><label class="form-label">Children</label><input type="number" class="form-input" min="0" max="8" placeholder="0"/></div>
+    </div>
+    <div class="form-group">
+      <label class="form-label">Room Type</label>
+      <select class="form-input form-select">
+        <option value="">Any Room</option>
+        <option>Classic Room (₹4,200/night)</option>
+        <option>Twin Room (₹5,000/night)</option>
+        <option>Deluxe Room (₹6,500/night)</option>
+        <option>Family Suite — Small (₹7,800/night)</option>
+        <option>Family Suite — Large (₹9,500/night)</option>
+        <option>Group Bungalow (₹10,000/night)</option>
+      </select>
+    </div>
+    <button class="btn-submit" style="width:100%;margin-top:8px;">Check Availability</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
