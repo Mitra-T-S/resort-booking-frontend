@@ -70,7 +70,7 @@ Add screenshots of the homepage and major sections here.
 
 ### Homepage
 
-![Homepage Screenshot](screenshots/homepage.png)
+![Homepage Screenshot](Screenshots/homepage.png)
 
 ## Learning Outcomes
 
